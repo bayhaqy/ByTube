@@ -1,5 +1,12 @@
 # Changelog
 
+## 3.7 (versionCode 10)
+- New player on phones and tablets: mini player, full screen, pop-up window (Android 8+), double tap to skip, hold for 2x, draggable seek bar, speed, loop, autoplay switch, child lock
+- Cleaner player buttons on all devices
+- New "Support us" page: PayPal, Buy Me a Coffee, QRIS, share, GitHub and social links; links now open when tapped
+- Update notice inside the app, with install after the parent PIN and Android's confirmation
+- New permission: install packages, used only for ByTube's own updates
+
 ## 3.6 (versionCode 9)
 - Phones and tablets in portrait: the painted background is no longer oversized; it now sits at the bottom at screen width
 - The app is now harder to reverse engineer or modify

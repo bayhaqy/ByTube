@@ -9,7 +9,7 @@ English | [Bahasa Indonesia](README.id.md)
 <p align="center">
   <img src="https://img.shields.io/badge/Android-5.0%2B-3ddc84" alt="Android 5.0+">
   <img src="https://img.shields.io/badge/TV%20%7C%20Phone%20%7C%20Tablet-supported-4a36c9" alt="TV, phone, tablet">
-  <img src="https://img.shields.io/badge/permission-Internet%20only-00a8a8" alt="Internet permission only">
+  <img src="https://img.shields.io/badge/permission-Internet%20%2B%20self%20update-00a8a8" alt="Internet and self-update permissions">
   <a href="CHANGELOG.md"><img src="https://img.shields.io/badge/changelog-read-blue" alt="Changelog"></a>
 </p>
 
@@ -27,6 +27,17 @@ My six-year-old likes watching videos on TV, but open video apps can lead anywhe
 - Subtitles (auto-translate when the video offers it) and video quality up to the highest available
 - 13 painted themes, 26 colours and a tappable mascot
 - Works with a TV remote, touch and keyboard
+
+**Player on phone and tablet**
+- Mini player (swipe down), full screen (swipe up or button)
+- Pop-up window (picture in picture) on Android 8+, also opens when you press Home
+- Double tap to skip 10 seconds, hold for 2x, draggable seek bar
+- Speed, quality, subtitles, autoplay, loop
+- Child lock: hold the lock button for about a second to unlock
+
+**Updates and support**
+- In-app notice when a new version is available; a parent installs it with one tap and Android's confirmation
+- Support page: PayPal, Buy Me a Coffee, QRIS, share, GitHub and social links
 
 **For parents**
 - PIN-protected Parent mode, PIN can be changed
@@ -91,12 +102,20 @@ My six-year-old likes watching videos on TV, but open video apps can lead anywhe
 </table>
 <p align="center"><img src="docs/screenshots/14-phone.jpg" width="260" alt="Phone layout"><br><sub>Phone layout</sub></p>
 
+### Player and support
+<table>
+<tr>
+<td width="50%" align="center"><a href="docs/screenshots/15-player.jpg"><img src="docs/screenshots/15-player.jpg" width="260" alt="Player on a phone"></a><br><sub>Player on a phone</sub></td>
+<td width="50%" align="center"><a href="docs/screenshots/16-support.jpg"><img src="docs/screenshots/16-support.jpg" width="260" alt="Support page"></a><br><sub>Support page</sub></td>
+</tr>
+</table>
+
 <sub>Screenshots come from a browser preview; statistics shown are sample data. Thumbnails, channel names and logos belong to their owners.</sub>
 
 ## Install
 **[Download ByTube.apk](https://bytube.bayhaqy.my.id/download)**
 
-Updating? Install the new file over the old one; your settings stay.
+Updating from 3.6 or older? Install the new file over the old one once; your settings stay. From 3.7 on, ByTube tells you when a new version is out and installs it after the parent PIN and Android's confirmation. Android may first ask you to allow ByTube to install apps.
 
 ### Phone or tablet
 1. Tap the download link and open the file.
@@ -139,8 +158,9 @@ Remind me to turn debugging off when done.
 | Action | TV remote | Phone or tablet |
 |---|---|---|
 | Move and open | Arrows and OK | Tap |
-| Play or pause | OK or play/pause | Tap the play button |
-| Skip 10 seconds | Left or right | Seek bar |
+| Play or pause | OK or play/pause | Tap the video, then the play button |
+| Skip 10 seconds | Left or right | Double tap left or right |
+| Mini player / full screen | - | Swipe down / swipe up |
 | Subtitles and quality | Press up or down to show controls | Tap the video to show controls |
 | Go back | Back | Back |
 
@@ -150,14 +170,17 @@ For voice search open **Search** and press the microphone.
 Open **About** (i icon). Choose **Month** or **Year** and use the arrows to move between periods. **Reset watch statistics** is in Parent mode, Settings.
 
 ## Privacy and safety
-- The app asks for **Internet access only**: no microphone, location, contacts, storage or Accessibility permission. Voice input is handled by your device's own speech service.
+- The app asks for **Internet access** and permission to **install its own updates** (Android always asks you to confirm). No microphone, location, contacts, storage or Accessibility permission. Voice input is handled by your device's own speech service.
 - Watch history and statistics stay on the device and are never uploaded.
 - Anonymous usage count: once per app start ByTube sends a random installation ID, the app version and device type; the server adds the country. No name, IP address or watch data is stored. Turn it off in Parent mode, Settings, **Anonymous statistics**.
 - The download link counts downloads per day, country and device type, then sends you to the file on GitHub.
+- Update check: ByTube reads the latest version number from bytube.bayhaqy.my.id. The update file comes from this repository and is only installed if it is signed with the same key.
+- On phones, donation and social links open only after the parent PIN.
 - Videos are played by YouTube, whose own terms and privacy policy apply.
 
 ## Requirements and limits
 - Android 5.0 or newer with internet access. Phone and tablet layouts were only checked in a browser.
+- Videos pause when the screen is off: YouTube does not allow background playback. Use the pop-up window instead.
 - Playback depends on YouTube and can stop working if YouTube changes. YouTube may show ads.
 - ByTube cannot turn the TV off; when the daily limit is reached it locks itself. The child can still leave the app, so limit other apps in your TV settings.
 - The word filter only looks at titles. Approving a channel is not reviewing every video, so keep an eye on what your child watches.

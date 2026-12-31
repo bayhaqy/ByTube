@@ -9,7 +9,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Android-5.0%2B-3ddc84" alt="Android 5.0+">
   <img src="https://img.shields.io/badge/TV%20%7C%20Phone%20%7C%20Tablet-supported-4a36c9" alt="TV, phone, tablet">
-  <img src="https://img.shields.io/badge/permission-Internet%20only-00a8a8" alt="Internet permission only">
+  <img src="https://img.shields.io/badge/permission-Internet%20%2B%20self%20update-00a8a8" alt="Izin Internet dan pembaruan aplikasi">
   <a href="CHANGELOG.md"><img src="https://img.shields.io/badge/perubahan-read-blue" alt="Changelog"></a>
 </p>
 
@@ -27,6 +27,17 @@ Anak saya (6 tahun) suka menonton di TV, tetapi aplikasi video terbuka bisa meng
 - Subtitle (terjemahan otomatis bila videonya mendukung) dan kualitas video sampai yang tertinggi
 - 13 tema lukisan, 26 warna, dan maskot yang bisa ditekan
 - Nyaman dengan remote TV, sentuhan, dan keyboard
+
+**Pemutar di HP dan tablet**
+- Pemutar mini (geser ke bawah), layar penuh (geser ke atas atau tombol)
+- Jendela pop-up (picture in picture) di Android 8+, juga muncul saat tekan Home
+- Ketuk dua kali untuk lompat 10 detik, tahan untuk 2x, bilah waktu bisa digeser
+- Kecepatan, kualitas, subtitle, putar otomatis, ulangi
+- Kunci anak: tahan tombol gembok sekitar 1 detik untuk membuka
+
+**Pembaruan dan dukungan**
+- Pemberitahuan di aplikasi saat ada versi baru; orang tua memasangnya dengan satu ketukan dan konfirmasi Android
+- Halaman dukungan: PayPal, Buy Me a Coffee, QRIS, bagikan, GitHub dan media sosial
 
 **Untuk orang tua**
 - Mode Orang Tua ber-PIN, PIN bisa diganti
@@ -91,12 +102,20 @@ Anak saya (6 tahun) suka menonton di TV, tetapi aplikasi video terbuka bisa meng
 </table>
 <p align="center"><img src="docs/screenshots/14-phone.jpg" width="260" alt="Tampilan HP"><br><sub>Tampilan HP</sub></p>
 
+### Pemutar dan dukungan
+<table>
+<tr>
+<td width="50%" align="center"><a href="docs/screenshots/15-player.jpg"><img src="docs/screenshots/15-player.jpg" width="260" alt="Pemutar di HP"></a><br><sub>Pemutar di HP</sub></td>
+<td width="50%" align="center"><a href="docs/screenshots/16-support.jpg"><img src="docs/screenshots/16-support.jpg" width="260" alt="Halaman dukungan"></a><br><sub>Halaman dukungan</sub></td>
+</tr>
+</table>
+
 <sub>Gambar diambil dari pratinjau di browser; angka statistik adalah data contoh. Thumbnail, nama, dan logo channel milik pemiliknya.</sub>
 
 ## Cara pasang
 **[Unduh ByTube.apk](https://bytube.bayhaqy.my.id/download)**
 
-Memperbarui? Pasang file baru di atas yang lama; setelan tetap tersimpan.
+Memperbarui dari 3.6 atau lebih lama? Pasang file baru di atas yang lama sekali saja; setelan tetap tersimpan. Mulai 3.7, ByTube memberi tahu saat ada versi baru dan memasangnya setelah PIN orang tua dan konfirmasi Android. Android mungkin lebih dulu meminta izin agar ByTube boleh memasang aplikasi.
 
 ### HP atau tablet
 1. Ketuk tautan unduh, lalu buka filenya.
@@ -139,8 +158,9 @@ Ingatkan saya untuk mematikan debugging setelah selesai.
 | Aksi | Remote TV | HP atau tablet |
 |---|---|---|
 | Pindah dan buka | Panah dan OK | Ketuk |
-| Putar atau jeda | OK atau play/pause | Ketuk tombol putar |
-| Lompat 10 detik | Kiri atau kanan | Bilah waktu |
+| Putar atau jeda | OK atau play/pause | Ketuk video, lalu tombol putar |
+| Lompat 10 detik | Kiri atau kanan | Ketuk dua kali sisi kiri atau kanan |
+| Pemutar mini / layar penuh | - | Geser ke bawah / ke atas |
 | Subtitle dan kualitas | Tekan atas atau bawah untuk memunculkan kendali | Ketuk video |
 | Kembali | Back | Back |
 
@@ -150,14 +170,17 @@ Untuk cari dengan suara, buka **Cari** lalu tekan ikon mikrofon.
 Buka **Tentang** (ikon i). Pilih **Bulan** atau **Tahun**, pindah periode dengan tombol panah. **Reset statistik tontonan** ada di Mode Orang Tua, Setelan.
 
 ## Privasi dan keamanan
-- Aplikasi hanya meminta **izin Internet**: tanpa mikrofon, lokasi, kontak, penyimpanan, atau Aksesibilitas. Input suara ditangani layanan suara bawaan perangkat.
+- Aplikasi meminta **izin Internet** dan izin **memasang pembaruannya sendiri** (Android selalu meminta konfirmasi). Tanpa mikrofon, lokasi, kontak, penyimpanan, atau Aksesibilitas. Input suara ditangani layanan suara bawaan perangkat.
 - Riwayat dan statistik tontonan tetap di perangkat dan tidak pernah diunggah.
 - Hitungan anonim: sekali setiap aplikasi dibuka, ByTube mengirim ID pemasangan acak, versi aplikasi, dan jenis perangkat; server menambahkan negara. Tidak ada nama, alamat IP, atau data tontonan yang disimpan. Bisa dimatikan di Mode Orang Tua, Setelan, **Statistik anonim**.
 - Tautan unduh menghitung jumlah unduhan per hari, negara, dan jenis perangkat, lalu meneruskan ke file di GitHub.
+- Cek pembaruan: ByTube membaca nomor versi terbaru dari bytube.bayhaqy.my.id. File pembaruan diambil dari repositori ini dan hanya dipasang jika ditandatangani kunci yang sama.
+- Di HP, tautan donasi dan media sosial hanya terbuka setelah PIN orang tua.
 - Video diputar oleh YouTube; ketentuan dan kebijakan privasi YouTube berlaku.
 
 ## Syarat dan keterbatasan
 - Android 5.0 ke atas dan butuh internet. Tampilan HP dan tablet baru dicek lewat browser.
+- Video berhenti saat layar mati: YouTube tidak mengizinkan pemutaran di latar belakang. Gunakan jendela pop-up.
 - Pemutaran bergantung pada YouTube dan bisa berhenti berfungsi jika YouTube berubah. YouTube bisa menampilkan iklan.
 - ByTube tidak bisa mematikan TV; saat batas harian habis aplikasi mengunci diri. Anak tetap bisa keluar dari aplikasi, jadi batasi aplikasi lain lewat setelan TV.
 - Saringan kata hanya melihat judul. Mengizinkan channel bukan berarti semua videonya sudah diperiksa, jadi tetap dampingi anak.
