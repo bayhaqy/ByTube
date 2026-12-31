@@ -33,7 +33,7 @@ Anak saya (6 tahun) suka menonton di TV, tetapi aplikasi video terbuka bisa meng
 - Jendela pop-up (picture in picture) di Android 8+, juga muncul saat tekan Home
 - Ketuk dua kali untuk lompat 10 detik, tahan untuk 2x, bilah waktu bisa digeser
 - Kecepatan, kualitas, subtitle, putar otomatis, ulangi
-- Kunci anak: tahan tombol gembok sekitar 1 detik untuk membuka
+- Kunci anak: menyembunyikan semua tombol dan daftar video; tahan tombol gembok sekitar 1 detik untuk membuka
 
 **Pembaruan dan dukungan**
 - Pemberitahuan di aplikasi saat ada versi baru; orang tua memasangnya dengan satu ketukan dan konfirmasi Android

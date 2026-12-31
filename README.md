@@ -33,7 +33,7 @@ My six-year-old likes watching videos on TV, but open video apps can lead anywhe
 - Pop-up window (picture in picture) on Android 8+, also opens when you press Home
 - Double tap to skip 10 seconds, hold for 2x, draggable seek bar
 - Speed, quality, subtitles, autoplay, loop
-- Child lock: hold the lock button for about a second to unlock
+- Child lock: hides every button and the video list; hold the lock button for about a second to unlock
 
 **Updates and support**
 - In-app notice when a new version is available; a parent installs it with one tap and Android's confirmation

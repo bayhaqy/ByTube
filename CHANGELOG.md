@@ -1,5 +1,9 @@
 # Changelog
 
+## 3.8 (versionCode 11)
+- Fixed: with the child lock on, the video list and buttons under the player could still be tapped on phones in portrait. Now only the video and the unlock button remain
+- Contact and social links are now only on the "Support us" page, no longer repeated on About
+
 ## 3.7 (versionCode 10)
 - New player on phones and tablets: mini player, full screen, pop-up window (Android 8+), double tap to skip, hold for 2x, draggable seek bar, speed, loop, autoplay switch, child lock
 - Cleaner player buttons on all devices
