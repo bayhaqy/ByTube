@@ -1,5 +1,16 @@
 # Changelog
 
+## 3.5 (versionCode 8)
+- Safer download: the app now asks for Internet access only. The Accessibility permission was removed, so it no longer turns the TV off; ByTube locks itself when time is up
+- New channels: Bing Indonesia, Kabi, BabyBus, Omar & Hana Indonesia, Yufid Kids. Removed: Kok Bisa?, Mr. DeMaio, Operation Ouch
+- Voice search, and voice input when adding a channel (uses the device's speech recogniser)
+- Channel tools: hide or show a channel, restore the default list, remove all
+- Video filter: hide titles with chosen words, or block a watched video
+- Watch statistics by month or year, kept only on the device
+- Anonymous usage count (version, device type, country), can be turned off in Parent mode
+- Support section, shown when donations are open
+- The download file is now called ByTube.apk
+
 ## 3.4 (versionCode 7)
 - 13 painted background themes and 26 colours that can be mixed freely
 - Parent mode split into Channels, Theme and Settings tabs for easier remote navigation
