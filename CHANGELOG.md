@@ -1,5 +1,9 @@
 # Changelog
 
+## 3.6 (versionCode 9)
+- Phones and tablets in portrait: the painted background is no longer oversized; it now sits at the bottom at screen width
+- The app is now harder to reverse engineer or modify
+
 ## 3.5 (versionCode 8)
 - Safer download: the app now asks for Internet access only. The Accessibility permission was removed, so it no longer turns the TV off; ByTube locks itself when time is up
 - New channels: Bing Indonesia, Kabi, BabyBus, Omar & Hana Indonesia, Yufid Kids. Removed: Kok Bisa?, Mr. DeMaio, Operation Ouch
